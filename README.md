@@ -26,7 +26,7 @@ A simple banking backend system built with Spring Boot.
 ## Setup Steps
 
 ### 1. Clone the project
-git clone https://github.com/yourusername/banking-core-system.git
+git clone https://github.com/SathishRajesh/Banking_Mini_Core_System-
 cd banking-core-system
 
 ### 2. Create Database in MySQL
