@@ -10,7 +10,7 @@
       "name": "Customer APIs",
       "item": [
         {
-          "name": "New Request",
+          "name": "create customer",
           "request": {
             "method": "POST",
             "header": [],
@@ -39,7 +39,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "get all customers",
           "request": {
             "method": "GET",
             "header": [],
@@ -59,7 +59,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "get customer by id",
           "request": {
             "method": "GET",
             "header": [],
@@ -80,7 +80,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "update customer",
           "request": {
             "method": "PUT",
             "header": [],
@@ -115,7 +115,7 @@
       "name": "Account APIs",
       "item": [
         {
-          "name": "New Request",
+          "name": "create account",
           "request": {
             "method": "POST",
             "header": [],
@@ -144,7 +144,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "get account",
           "request": {
             "method": "GET",
             "header": [],
@@ -165,7 +165,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "customer accounts",
           "request": {
             "method": "GET",
             "header": [],
@@ -187,7 +187,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "account by number",
           "request": {
             "method": "GET",
             "header": [],
@@ -209,7 +209,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "balance",
           "request": {
             "method": "GET",
             "header": [],
@@ -232,7 +232,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "close account",
           "request": {
             "method": "GET",
             "header": []
@@ -245,7 +245,7 @@
       "name": "Transaction APIs",
       "item": [
         {
-          "name": "New Request",
+          "name": "deposit",
           "request": {
             "method": "POST",
             "header": [],
@@ -275,7 +275,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "withdraw",
           "request": {
             "method": "POST",
             "header": [],
@@ -305,7 +305,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "transfer",
           "request": {
             "method": "POST",
             "header": [],
@@ -335,7 +335,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "history",
           "request": {
             "method": "GET",
             "header": []
@@ -343,7 +343,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "today",
           "request": {
             "method": "GET",
             "header": []
@@ -351,7 +351,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "statement",
           "request": {
             "method": "GET",
             "header": []
@@ -364,7 +364,7 @@
       "name": "Report APIs",
       "item": [
         {
-          "name": "New Request",
+          "name": "daily statement",
           "request": {
             "method": "GET",
             "header": [],
@@ -386,7 +386,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "summary",
           "request": {
             "method": "GET",
             "header": [],
@@ -408,7 +408,7 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "date range",
           "request": {
             "method": "GET",
             "header": []
